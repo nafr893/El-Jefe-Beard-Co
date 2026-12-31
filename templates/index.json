@@ -11,6 +11,7 @@
   "sections": {
     "hero_jVaWmY": {
       "type": "hero",
+      "custom_css": [".hero__media-wrapper {background: #efe2d9;}", ".hero__image {position: absolute; width: min(52vw, 89svh); height: min(52vw, 89svh); left: auto; right: 1%; top: 50%; transform: translateY(-50%); mask-image: linear-gradient(to right, transparent, black 9%, black 98%, transparent), linear-gradient(to bottom, transparent, black 3%, black 97%, transparent); mask-composite: intersect;}", ".text-block--background p {color: #fff !important; font-weight: 700;}"],
       "blocks": {
         "text_mh8W3q": {
           "type": "text",
@@ -40,7 +41,7 @@
         "text_idXHkj": {
           "type": "text",
           "settings": {
-            "text": "<h2><strong>OIL + BUTTER COMBO</strong></h2>",
+            "text": "<h2><strong>OIL + BUTTER BOX</strong></h2>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -112,7 +113,7 @@
         "link": "",
         "open_in_new_tab": false,
         "media_type_1": "image",
-        "image_1": "shopify://shop_images/Balm_and_Oil_Combo_aa263f8d-f17d-419a-8b39-075d2a68babb.webp",
+        "image_1": "shopify://shop_images/El-Jefe-Oil-Butter-Marbled-Comb.png",
         "media_type_2": "image",
         "content_direction": "column",
         "vertical_on_mobile": true,
